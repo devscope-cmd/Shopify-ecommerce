@@ -17,6 +17,7 @@ class <%= @job_class_name %> < ActiveJob::Base
     end
 
     shop.with_shopify_session do |session|
+    ## webhook processing logic
     end
   end
 end
